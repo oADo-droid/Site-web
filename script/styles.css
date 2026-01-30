@@ -1,0 +1,207 @@
+.hidden{
+    display: none;
+}
+
+.black-backround {
+    background-size: auto;
+    background-color: black;
+}
+
+.linkPositionN{
+    position: absolute;
+    top: 539px;
+    left: 1170px;
+    position: fixed;
+}
+
+.linkPositionB{
+    position: absolute;
+    top: 539px;
+    left: 1050px;
+    position: fixed;
+}
+
+.logo {
+    position: absolute;
+    top: 00px;
+    left: 295px;
+}
+
+.text{
+    color: #9400D3;
+    font-family:cursive;
+}
+
+.title{
+    color:#00BFFF;
+    font-family: Cinzel;
+}
+
+.fateposter{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+.fateposter2{
+    position: absolute;
+    top: 0px;
+    left: 965px;
+}
+
+.rinArcher{
+    position: absolute;
+    top: 350px;
+    left: 250px;
+}
+
+.imageP1{
+    position: absolute;
+    top: 150px;
+    left: 0px;}
+.t1{
+    position: absolute;
+    top: 150px;
+    left: 190px;
+    color: #9400D3;
+    font-family:cursive;
+}
+
+   
+.imageP2{
+    position: absolute;
+    top: 150px;
+    left: 600px;
+}
+.t2{
+    position: absolute;
+    top: 150px;
+    left: 820px;
+    color: #9400D3;
+    font-family:cursive;
+}
+
+.imageP3{
+    position: absolute;
+    top: 420px;
+    left: 0px;
+}
+.t3{
+    position: absolute;
+    top: 420px;
+    left: 200px;
+    color: #9400D3;
+    font-family:cursive;
+}
+.imageP4{
+    position: absolute;
+    top: 450px;
+    left: 600px;
+}
+.t4{
+    position: absolute;
+    top: 450px;
+    left: 1050px;
+    color: #9400D3;
+    font-family:cursive;
+} 
+.imageP5{
+    position: absolute;
+    top: 710px;
+    left: 0px;   
+}
+.t5{
+    position: absolute;
+    top: 710px;
+    left: 310px;
+    color: #9400D3;
+    font-family:cursive;
+}
+.imageP6{
+    position: absolute;
+    top: 710px;
+    left: 600px;
+}
+.t6{
+   position: absolute;
+    top: 710px;
+    left: 1050px;
+    color: #9400D3;
+    font-family:cursive; 
+}
+.imageP7{
+    position: absolute;
+    top: 980px;
+    left:600px ;
+}
+.t7{
+   position: absolute;
+    top: 980px;
+    left: 310px;
+    color: #9400D3;
+    font-family:cursive; 
+}
+.imageP8{
+    position: absolute;
+    top: 980px;
+    left: 0px;
+}
+.t8{
+    position: absolute;
+    top: 980px;
+    left: 930px;
+    color: #9400D3;
+    font-family:cursive; 
+}
+.imageP9{
+    position: absolute;
+    top: 1200px;
+    left: 0px;
+}
+.t9{
+    position: absolute;
+    top: 1200px;
+    left: 190px;
+    color: #9400D3;
+    font-family:cursive; 
+}
+
+.imageP10{
+    position: absolute;
+    top: 1200px;
+    left: 600px;
+}
+.t10{
+    position: absolute;
+    top: 1200px;
+    left: 930px;
+    color: #9400D3;
+    font-family:cursive;
+}
+
+
+a:hover{
+    color:blue;
+    text-decoration: underline;
+}
+
+a{
+    color: purple;
+    text-decoration: none;
+}
+
+video{
+    position: absolute;
+    top: 315px;
+    left: 500px;
+}
+
+body {
+    background: linear-gradient(120deg, #001F3F, #000000);
+}
+
+
+
+
+
+
